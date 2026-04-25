@@ -25,7 +25,7 @@ Plus one bonus pattern doc:
 Instead, in your own Claude Code session, paste this prompt:
 
 ```
-Read the repo https://github.com/<USER>/claude-code-superpowers - the README first, then the individual component folders under skills/, hooks/, memory/, patterns/.
+Read the repo https://github.com/Luis247911/claude-code-superpowers - the README first, then the individual component folders under skills/, hooks/, memory/, patterns/.
 
 Before you suggest installing anything:
 

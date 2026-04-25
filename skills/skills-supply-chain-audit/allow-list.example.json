@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy this file to ~/.claude/supply-chain-allow-list.json and add hosts you trust. Hosts here are merged with a small built-in default set (github.com, anthropic.com, pypi.org, npmjs.org, etc.). Subdomain matches work automatically.",
+  "hosts": [
+    "your-company.com",
+    "your-internal-tool.example",
+    "openai.com",
+    "huggingface.co"
+  ]
+}

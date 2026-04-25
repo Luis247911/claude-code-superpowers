@@ -1,0 +1,4 @@
+- [User profile](user_example.md) — short hook describing who the user is and how they work
+- [Feedback example](feedback_example.md) — short hook describing a correction or validated approach
+- [Project example](project_example.md) — short hook describing an active project decision
+- [Reference example](reference_example.md) — short hook describing where to find something external

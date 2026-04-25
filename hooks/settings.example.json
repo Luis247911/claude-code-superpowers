@@ -1,0 +1,25 @@
+{
+  "_comment": "Example snippet - merge the 'hooks' object into your existing ~/.claude/settings.json. Adjust the absolute path to session-bootstrap.py.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /absolute/path/to/claude-code-superpowers/hooks/session-bootstrap.py"
+          }
+        ]
+      }
+    ]
+  },
+  "_env_overrides_optional": {
+    "_comment": "Set these in your shell profile (export VAR=value) to point the hook at a different project layout.",
+    "CLAUDE_BOOTSTRAP_ROOT": "/path/to/your/project",
+    "CLAUDE_BOOTSTRAP_STATUS_FILE": "STATUS.md",
+    "CLAUDE_BOOTSTRAP_PROJECTS_GLOB": "projects/*/PROJECT.md",
+    "CLAUDE_BOOTSTRAP_BRIEFING_DIR": "wiki/briefings",
+    "CLAUDE_BOOTSTRAP_LOG_FILE": "wiki/_log.md",
+    "CLAUDE_BOOTSTRAP_MAX_TOTAL": "12000"
+  }
+}
